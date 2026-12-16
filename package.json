@@ -1,0 +1,20 @@
+{
+  "name": "sorteo-amigo-secreto",
+  "version": "1.0.0",
+  "description": "Amigo secreto navideño: cada persona abre su propio enlace privado.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "license": "MIT"
+}

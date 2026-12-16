@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: sorteo-amigo-secreto
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      # Cadena de conexión de Neon (la pegas en el panel de Render, no va en el repo)
+      - key: DATABASE_URL
+        sync: false
